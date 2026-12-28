@@ -11,6 +11,7 @@ Python, PyTorch, scikit-learn, Docker, Kubernetes
 ## Projets
 
 - **[RailInsight](https://github.com/bouharrameryem-gmail-com/railinsight)** — analyse des retards de trains français (open data SNCF) : pipeline de données, analyse statistique et dashboard Streamlit. Projet d’équipe Télécom Paris (ingénierie et analyse de données).
+- **[agent-ia](https://github.com/meryem-bouharra/agent-ia)** — petit agent IA pour le terminal, en Python : function calling, retry/backoff, validation des entrées, tests. En cours de développement.
 
 ## Formation
 
