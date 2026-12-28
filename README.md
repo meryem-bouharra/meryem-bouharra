@@ -8,6 +8,10 @@ Mon travail se concentre sur les modèles, leur évaluation et le ML en producti
 
 Python, PyTorch, scikit-learn, Docker, Kubernetes
 
+## Projets
+
+- **[RailInsight](https://github.com/bouharrameryem-gmail-com/railinsight)** — analyse des retards de trains français (open data SNCF) : pipeline de données, analyse statistique et dashboard Streamlit. Projet d’équipe Télécom Paris (ingénierie et analyse de données).
+
 ## Formation
 
 - **Télécom Paris** — Mastère Spécialisé IA Expert Data & MLOps, fin prévue en juin 2027
