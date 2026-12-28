@@ -4,6 +4,10 @@ Ingénieure IA/ML & MLOps, basée à Paris.
 
 Mon travail se concentre sur les modèles, leur évaluation et le ML en production — plutôt que sur l’assemblage de prompts ou d’agents.
 
+## Outils
+
+Python, PyTorch, scikit-learn, Docker, Kubernetes
+
 ## Formation
 
 - **Télécom Paris** — Mastère Spécialisé IA Expert Data & MLOps, fin prévue en juin 2027
